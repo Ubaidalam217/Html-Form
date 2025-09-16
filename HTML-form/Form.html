@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Fill The Form</h2>
+        <form action="backed.php">
+            <div>
+                <label for="name">Name</label>
+                <input type="text" name="myName" placeholder="Enter Your Name" id="name">
+            </div>
+            <br>
+            <div>
+                <label for="Student Id">Role Number</label>
+                <input type="text" name="myStudent Id" placeholder="Enter Your Student Id" id="Student Id">
+            </div>
+            <br>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" name="myEmail" id="email">
+            </div>
+            <br>
+    
+            <div>
+                <label for="date">Date</label>
+                <input type="date" name="myDate" id="date">
+            </div>
+            <br>
+    
+            <div>
+                <label for="eligible">Are you eligible</label>
+                <input type="checkbox" name="myEligible" checked id="eligible">
+            </div>
+            <br>
+            <div>
+                <label for="gender">Gender: Male</label>
+                <input type="radio" name="myGender" id="gender">
+                <label for="Female">Female</label>
+                <input type="radio" name="myGender" id="Female">
+                <label for="Custom">Custom</label>
+                <input type="radio" name="myGender" id="Custom">
+            </div>
+            
+            <div>
+                <br>
+                <div>
+                    <label for="Subject">Subject</label>
+                    <select name="mySubject" id="Subject">
+                        <option value="Maths" selected>Maths</option>
+                        <option value="Physics" >Physics</option>
+                        <option value="Chemistry">Chemistry</option>
+                        <option value="Urdu" >Urdu</option>
+                    </select>
+                </div>
+                <br>
+                <label for="textarea">Write about my self</label>
+                <br><textarea name="myText" cols="90" rows="10" id="textarea">
+                 </textarea>
+            </div>
+    
+            <div>
+                <label for="submit"></label>
+                <input type="submit" value="Submit Now" id="submit">
+                <label for="reset"></label>
+                <input type="reset" value="Rest now" id="reset">
+            </div>
+            <br>
+    
+    
+    
+        </form>
+
+    </div>
+</body>
+
+</html>
